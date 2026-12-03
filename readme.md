@@ -311,6 +311,8 @@ If you add `--command 'show version'`, the probe will run one post-auth interact
 
 ## Developer Validation
 
+For team setup and behavior changes, follow the [NetMigo development process](DEVELOPMENT_PROCESS.md). Start from a fresh checkout and obtain the private Synapse onboarding handoff from the project maintainer.
+
 Run these checks from the repository root:
 
 ```bash
